@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.62] - 2026-11-30
+
+### Changed
+- Updated Public Suffix List
+
+### Summary
+
+- Added 3 suffix(es)
+- Removed 0 suffix(es)
+
+### Added Suffixes
+
+- `deed.page`
+- `deepdynamic.space`
+- `freshasite.com`
+
 ## [3.1.61] - 2026-11-29
 
 ### Changed
@@ -1932,7 +1948,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Linux compatibility via FoundationNetworking
 - Utility script for updating embedded Public Suffix List
 
-[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.61...HEAD
+[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.62...HEAD
+[3.1.62]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.61...3.1.62
 [3.1.61]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.60...3.1.61
 [3.1.60]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.59...3.1.60
 [3.1.59]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.58...3.1.59
