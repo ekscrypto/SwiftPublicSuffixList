@@ -7,6 +7,34 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.63] - 2026-12-02
+
+### Changed
+- Updated Public Suffix List
+
+### Summary
+
+- Added 15 suffix(es)
+- Removed 0 suffix(es)
+
+### Added Suffixes
+
+- `*.loop32.app`
+- `abasthan.app`
+- `api.myxclade.com`
+- `apps.aos.qa.quanticxusercontent.com`
+- `apps.aos.quanticxusercontent.com`
+- `artifen.site`
+- `brainerce.app`
+- `draftbit.dev`
+- `draftbit.page`
+- `ferrite.run`
+- `flypod.page`
+- `myxclade.com`
+- `pdaspace.cz`
+- `threadedstack.dev`
+- `zite.so`
+
 ## [3.1.62] - 2026-11-30
 
 ### Changed
@@ -1948,7 +1976,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Linux compatibility via FoundationNetworking
 - Utility script for updating embedded Public Suffix List
 
-[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.62...HEAD
+[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.63...HEAD
+[3.1.63]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.62...3.1.63
 [3.1.62]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.61...3.1.62
 [3.1.61]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.60...3.1.61
 [3.1.60]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.59...3.1.60
