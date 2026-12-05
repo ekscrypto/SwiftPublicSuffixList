@@ -7,6 +7,32 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.65] - 2026-12-05
+
+### Changed
+- Updated Public Suffix List
+
+### Summary
+
+- Added 9 suffix(es)
+- Removed 1 suffix(es)
+
+### Added Suffixes
+
+- `*.hercules.cloud`
+- `bigscoots-staging.com`
+- `c-om.kr`
+- `c-om.us`
+- `digicompute.dev`
+- `framersandbox.com`
+- `frmr.app`
+- `html2site.com`
+- `kgdrop.com`
+
+### Removed Suffixes
+
+- `hercules-app.com`
+
 ## [3.1.64] - 2026-12-04
 
 ### Changed
@@ -2004,7 +2030,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Linux compatibility via FoundationNetworking
 - Utility script for updating embedded Public Suffix List
 
-[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.64...HEAD
+[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.65...HEAD
+[3.1.65]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.64...3.1.65
 [3.1.64]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.63...3.1.64
 [3.1.63]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.62...3.1.63
 [3.1.62]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.61...3.1.62
