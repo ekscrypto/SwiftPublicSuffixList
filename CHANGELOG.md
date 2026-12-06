@@ -7,6 +7,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.66] - 2026-12-06
+
+### Changed
+- Updated Public Suffix List
+
+### Summary
+
+- Added 11 suffix(es)
+- Removed 0 suffix(es)
+
+### Added Suffixes
+
+- `*.litng.ai`
+- `cans.page`
+- `editor-canvas-dev.weweb.app`
+- `editor-canvas.weweb.app`
+- `foundable.app`
+- `nanou.page`
+- `preview.vekrunapp.com`
+- `production.weweb.app`
+- `skyscribe.site`
+- `staging.weweb.app`
+- `suddn.page`
+
 ## [3.1.65] - 2026-12-05
 
 ### Changed
@@ -2030,7 +2054,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Linux compatibility via FoundationNetworking
 - Utility script for updating embedded Public Suffix List
 
-[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.65...HEAD
+[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.66...HEAD
+[3.1.66]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.65...3.1.66
 [3.1.65]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.64...3.1.65
 [3.1.64]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.63...3.1.64
 [3.1.63]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.62...3.1.63
