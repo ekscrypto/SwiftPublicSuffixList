@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.67] - 2026-12-07
+
+### Changed
+- Updated Public Suffix List
+
+### Summary
+
+- Added 4 suffix(es)
+- Removed 0 suffix(es)
+
+### Added Suffixes
+
+- `bbroot.com`
+- `bot.cd`
+- `l.cd`
+- `var.re`
+
 ## [3.1.66] - 2026-12-06
 
 ### Changed
@@ -2054,7 +2071,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Linux compatibility via FoundationNetworking
 - Utility script for updating embedded Public Suffix List
 
-[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.66...HEAD
+[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.67...HEAD
+[3.1.67]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.66...3.1.67
 [3.1.66]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.65...3.1.66
 [3.1.65]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.64...3.1.65
 [3.1.64]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.63...3.1.64
