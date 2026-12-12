@@ -7,6 +7,34 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.70] - 2026-12-12
+
+### Changed
+- Updated Public Suffix List
+
+### Summary
+
+- Added 15 suffix(es)
+- Removed 0 suffix(es)
+
+### Added Suffixes
+
+- `ap-southeast-2.convex.cloud`
+- `ap-southeast-2.convex.site`
+- `apac.smithbox.dev`
+- `aws.smithbox.dev`
+- `azure.smithbox.dev`
+- `ca-central-1.convex.cloud`
+- `ca-central-1.convex.site`
+- `eu.smithbox.dev`
+- `frame.awenusercontent.com`
+- `hosting.agentlab.run`
+- `mydoo.page`
+- `smithbox.dev`
+- `thefusebase.app`
+- `unrent.page`
+- `usercontent.me`
+
 ## [3.1.69] - 2026-12-09
 
 ### Changed
@@ -2112,7 +2140,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Linux compatibility via FoundationNetworking
 - Utility script for updating embedded Public Suffix List
 
-[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.69...HEAD
+[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.70...HEAD
+[3.1.70]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.69...3.1.70
 [3.1.69]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.68...3.1.69
 [3.1.68]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.67...3.1.68
 [3.1.67]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.66...3.1.67
