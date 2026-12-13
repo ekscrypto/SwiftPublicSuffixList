@@ -7,6 +7,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.71] - 2026-12-13
+
+### Changed
+- Updated Public Suffix List
+
+### Summary
+
+- Added 11 suffix(es)
+- Removed 0 suffix(es)
+
+### Added Suffixes
+
+- `*.sbox.sh`
+- `ee.cd`
+- `eu.vesence.app`
+- `here-apps.io`
+- `is.here.io`
+- `lumi.ing`
+- `neolo.app`
+- `on.spaceapp.dev`
+- `us.vesence.app`
+- `vesence.app`
+- `wolkie.dev`
+
 ## [3.1.70] - 2026-12-12
 
 ### Changed
@@ -2140,7 +2164,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Linux compatibility via FoundationNetworking
 - Utility script for updating embedded Public Suffix List
 
-[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.70...HEAD
+[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.71...HEAD
+[3.1.71]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.70...3.1.71
 [3.1.70]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.69...3.1.70
 [3.1.69]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.68...3.1.69
 [3.1.68]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.67...3.1.68
