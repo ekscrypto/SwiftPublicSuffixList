@@ -7,6 +7,40 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.72] - 2026-12-16
+
+### Changed
+- Updated Public Suffix List
+
+### Summary
+
+- Added 10 suffix(es)
+- Removed 8 suffix(es)
+
+### Added Suffixes
+
+- `app.layerbase.tech`
+- `bkk1.xverstorage.com`
+- `codara.cloud`
+- `kk5.uk`
+- `layerbase.tech`
+- `meetsurge.page`
+- `onakuru.app`
+- `statikcms.app`
+- `tun.unrent.page`
+- `withamp.app`
+
+### Removed Suffixes
+
+- `1kapp.com`
+- `appchizi.com`
+- `applinzi.com`
+- `mircloud.ru`
+- `nett.to`
+- `ntdll.top`
+- `sinaapp.com`
+- `vipsinaapp.com`
+
 ## [3.1.71] - 2026-12-13
 
 ### Changed
@@ -2164,7 +2198,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Linux compatibility via FoundationNetworking
 - Utility script for updating embedded Public Suffix List
 
-[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.71...HEAD
+[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.72...HEAD
+[3.1.72]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.71...3.1.72
 [3.1.71]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.70...3.1.71
 [3.1.70]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.69...3.1.70
 [3.1.69]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.68...3.1.69
