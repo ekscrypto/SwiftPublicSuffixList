@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.73] - 2026-12-18
+
+### Changed
+- Updated Public Suffix List
+
+### Summary
+
+- Added 0 suffix(es)
+- Removed 1 suffix(es)
+
+### Removed Suffixes
+
+- `wafflecell.com`
+
 ## [3.1.72] - 2026-12-16
 
 ### Changed
@@ -2198,7 +2212,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Linux compatibility via FoundationNetworking
 - Utility script for updating embedded Public Suffix List
 
-[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.72...HEAD
+[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.73...HEAD
+[3.1.73]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.72...3.1.73
 [3.1.72]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.71...3.1.72
 [3.1.71]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.70...3.1.71
 [3.1.70]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.69...3.1.70
