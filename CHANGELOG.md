@@ -7,6 +7,41 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.75] - 2026-12-22
+
+### Changed
+- Updated Public Suffix List
+
+### Summary
+
+- Added 18 suffix(es)
+- Removed 1 suffix(es)
+
+### Added Suffixes
+
+- `amp.pr`
+- `apps.arraylake.app`
+- `clusterz.app`
+- `furry.biz`
+- `gitmoap.page`
+- `hostilo.page`
+- `louped.dev`
+- `louped.page`
+- `meticulous-preview.app`
+- `miovisionusercontent.com`
+- `ndjp.net`
+- `nl0.net`
+- `onstacks.site`
+- `phronsandbox.com`
+- `preview.xmit.co`
+- `runkeg.dev`
+- `simularbox.app`
+- `tz.kg`
+
+### Removed Suffixes
+
+- `*.xmit.co`
+
 ## [3.1.74] - 2026-12-19
 
 ### Changed
@@ -2234,7 +2269,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Linux compatibility via FoundationNetworking
 - Utility script for updating embedded Public Suffix List
 
-[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.74...HEAD
+[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.75...HEAD
+[3.1.75]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.74...3.1.75
 [3.1.74]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.73...3.1.74
 [3.1.73]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.72...3.1.73
 [3.1.72]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.71...3.1.72
