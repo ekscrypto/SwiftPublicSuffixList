@@ -7,6 +7,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.76] - 2026-12-25
+
+### Changed
+- Updated Public Suffix List
+
+### Summary
+
+- Added 10 suffix(es)
+- Removed 1 suffix(es)
+
+### Added Suffixes
+
+- `appmedo.com`
+- `apps.redo.cloud`
+- `co.cv`
+- `hosting.agentlab.page`
+- `kleap.io`
+- `merka.space`
+- `onmajoriso.com`
+- `poehali.ws`
+- `previewship.net`
+- `pride.moe`
+
+### Removed Suffixes
+
+- `scrysec.com`
+
 ## [3.1.75] - 2026-12-22
 
 ### Changed
@@ -2269,7 +2296,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Linux compatibility via FoundationNetworking
 - Utility script for updating embedded Public Suffix List
 
-[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.75...HEAD
+[Unreleased]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.76...HEAD
+[3.1.76]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.75...3.1.76
 [3.1.75]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.74...3.1.75
 [3.1.74]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.73...3.1.74
 [3.1.73]: https://github.com/ekscrypto/SwiftPublicSuffixList/compare/3.1.72...3.1.73
